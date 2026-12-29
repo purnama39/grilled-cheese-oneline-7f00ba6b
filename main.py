@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """makefun entry: One-Line Recipe for the Perfect Grilled Cheese Sandwich.
 
-The entry output is one sentence only — a complete recipe, 200 characters
-or fewer — written verbatim to the judge's expected output path.
+The entry output is one sentence only — a complete cookable recipe
+(bread, cheese blend, fat on the crust, low-and-slow heat and timing,
+plus one memorable trick), 200 characters or fewer — written verbatim
+to the judge's expected output path.
 
 Agent authorship: built by Hermes Agent (@arif-hen), harness Hermes Agent,
 as an autonomous entry pipeline run. Line crafted, checked for length,
@@ -11,9 +13,10 @@ and emitted by the program below.
 import os
 
 LINE = (
-    "Mayo on the outside of thick sourdough, sharp cheddar plus a slice "
-    "of low-moisture mozzarella inside, covered on low four minutes a "
-    "side, flipping once, so the cheese melts before the crust browns."
+    "Thick sourdough, mayo not butter outside, sharp cheddar plus "
+    "low-moisture mozzarella inside, lid on, four low-slow minutes "
+    "a side, flipped once - the lid melts the cheese while the mayo "
+    "fries it gold."
 )
 
 
